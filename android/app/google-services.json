@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "38274050912",
+    "project_id": "kisanoneproject",
+    "storage_bucket": "kisanoneproject.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:38274050912:android:2ce01e0ddbe98353560c05",
+        "android_client_info": {
+          "package_name": "com.example.kisanone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx4R4ClcnhlarX5y0XidAbbrktGEK5WaY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

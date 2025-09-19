@@ -19,6 +19,8 @@ dependencies:
   weather: ^3.2.1
   cached_network_image: ^3.3.0
   shared_preferences: ^2.2.2
+  firebase_auth: ^6.0.2
+  firebase_core: ^4.1.0
 
 dev_dependencies:
   flutter_test:
